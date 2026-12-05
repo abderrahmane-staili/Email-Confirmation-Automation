@@ -68,7 +68,7 @@ The workflow retrieves customer records, checks confirmation status, and process
 ## Project Structure
 
 ```text
-n8n-Google-Sheets-Email-Confirmation-Automation/
+Email-Confirmation-Automation/
 │
 ├── workflow.json
 ├── README.md
