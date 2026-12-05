@@ -75,7 +75,7 @@ n8n-Google-Sheets-Email-Confirmation-Automation/
 │
 └── docs/
     └── images/
-        └── workflow-architecture.png
+        └── workflows.png
 ```
 
 ## Security
