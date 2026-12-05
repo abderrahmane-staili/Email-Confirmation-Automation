@@ -2,7 +2,7 @@
 # n8n Google Sheets Email Confirmation Automation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="90" />
+  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="190" />
   <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" height="90" />
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="90" />
   <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="90" />
@@ -98,7 +98,7 @@ MIT License.
 
 ## Author
 
-**Abderrahmane Staili**
+**MR ABDERRAHMANE STAILI**
 
 AI Automation & AI Agent Developer
 
