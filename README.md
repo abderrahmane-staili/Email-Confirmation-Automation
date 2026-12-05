@@ -2,10 +2,10 @@
 # n8n Google Sheets Email Confirmation Automation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" height="90" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" height="90" />
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="90" />
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="90" />
 </p>
 
 ## Overview
@@ -16,9 +16,16 @@ The workflow retrieves customer records, checks confirmation status, and process
 
 ## Workflow Architecture
 
-<p align="center">
-  <img src="docs/images/workflow-architecture.png" alt="Workflow Architecture" width="100%" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="Docs/images/Matplotlib%20Chart.png" width="90%" />
+    </td>
+    <td align="center">
+      <img src="Docs/images/Google%20Sheets%20Email%20Confirmation%20Workflow-1.png" width="90%" />
+    </td>
+  </tr>
+</table>
 
 ## Key Features
 
